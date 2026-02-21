@@ -20,7 +20,8 @@ Este projeto foi um dos meus estudos de programação, onde pude praticar:
 ## 📦 Como rodar o projeto
 1. Clone este repositório.
 2. Abra o arquivo `index.html` no seu navegador.
-3. Digite o nome da sua série favorita e divirta-se!
+3. Digite o nome de um filme e série e teste!
 
 ---
+
 *Projeto desenvolvido por [Pedro Henrique Marcelino](https://github.com/Dev-PedroMarcelino) - Estudante de Sistemas de Informação na FHO.*
