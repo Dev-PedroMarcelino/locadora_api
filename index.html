@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devflix | Catálogo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Variáveis de Cores */
+        :root {
+            --primaria: #E50914; /* Vermelho Netflix */
+            --fundo: #141414;
+            --card: #2F2F2F;
+            --texto: #FFFFFF;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        h1 {
+            color: var(--primaria);
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: -2px;
+        }
+
+        /* Barra de Busca */
+        .search-area {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 50px;
+        }
+
+        input {
+            padding: 12px 20px;
+            width: 300px;
+            border-radius: 4px;
+            border: none;
+            background: #333;
+            color: white;
+            font-size: 1rem;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: var(--primaria);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: #ff0f1b;
+        }
+
+        /* Grid de Filmes */
+        #listaFilmes {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Card Individual */
+        .movie-card {
+            background: var(--card);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .movie-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .movie-card h3 {
+            font-size: 1.1rem;
+            padding: 10px;
+            margin: 0;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #erro {
+            color: var(--primaria);
+            text-align: center;
+            font-weight: bold;
+        }
+
+/* Onde todos os cards moram */
+#listaFilmes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Cria colunas automáticas */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Estilo do Card Individual */
+.movie-card {
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden; /* Faz a imagem respeitar a borda arredondada */
+    transition: transform 0.3s ease; /* Efeito de zoom ao passar o mouse */
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.movie-card:hover {
+    transform: scale(1.05); /* O card cresce um pouquinho */
+    border-color: #E50914; /* Borda fica vermelha no hover */
+}
+
+.movie-card img {
+    width: 100%; /* Imagem ocupa toda a largura do card */
+    height: 300px;
+    object-fit: cover; /* Ajusta a imagem sem esticar */
+}
+
+.movie-card h3 {
+    font-size: 1rem;
+    padding: 10px;
+    color: white;
+    margin: 0;
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PEDROFLIX</h1>
+    </header>
+
+    <div class="search-area">
+        <input type="text" id="filmeInput" placeholder="O que vamos assistir hoje?">
+        <button id="btnBuscar">Pesquisar</button>
+    </div>
+
+    <div id="erro"></div>
+    <div id="listaFilmes"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
