@@ -1,4 +1,4 @@
-# 🎬 PedroFlix - Catálogo de Filmes Dinâmico
+# 🎬 Devflix - Catálogo de Filmes Dinâmico
 
 Bem-vindo ao **PedroFlix**! Este é um projeto que desenvolvi para aprofundar meus conhecimentos em **JavaScript Moderno**, consumo de **APIs assíncronas** e manipulação dinâmica do **DOM**.
 
@@ -25,3 +25,4 @@ Este projeto foi um dos meus estudos de programação, onde pude praticar:
 ---
 
 *Projeto desenvolvido por [Pedro Henrique Marcelino](https://github.com/Dev-PedroMarcelino) - Estudante de Sistemas de Informação na FHO.*
+
